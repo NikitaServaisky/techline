@@ -1,0 +1,28 @@
+// Healthcheck
+GET http://localhost:4000/api/health
+
+###
+// Contact
+POST http://localhost:4000/api/contact
+Content-Type: application/json
+
+{
+  "name": "Test User",
+  "email": "user@example.com",
+  "phone": "050-1234567",
+  "message": "Hello from the .http file!"
+}
+
+###
+// Order
+POST http://localhost:4000/api/order
+Content-Type: application/json
+
+{
+  "plan": "מקצועי",
+  "name": "Customer Name",
+  "email": "customer@example.com",
+  "phone": "052-5555555",
+  "message": "I want the Pro plan",
+  "terms": true
+}
